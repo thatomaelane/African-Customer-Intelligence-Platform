@@ -206,7 +206,7 @@ African-Customer-Intelligence-Platform/
 
 ---
 
-# 📈 Analytics Included
+# Analytics Included
 
 - Customer Segmentation
 - Customer Risk Analysis
